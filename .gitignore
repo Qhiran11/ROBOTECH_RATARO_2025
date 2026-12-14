@@ -1,0 +1,126 @@
+# ==============================================================================
+# .gitignore — RATARO (KRSTI) | ROBOTECH TADULAKO & DIVISI IRIS 2025
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Python Virtual Environments & Packaging
+# (Menghindari ~1.5 GB file .venv di Project/Rataro Games & Robot Tari For Fun)
+# ------------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.Python
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+*.egg
+
+# ------------------------------------------------------------------------------
+# Python Bytecode, Cache & Tooling
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ------------------------------------------------------------------------------
+# PyInstaller Build Outputs & Machine-Specific Spec Files
+# (Artefak build di Project/*/build, Project/*/dist, dan path lokal pada *.spec)
+# ------------------------------------------------------------------------------
+build/
+dist/
+*.spec
+*.pkg
+*.pyz
+*.toc
+xref-*.html
+warn-*.txt
+base_library.zip
+
+# ------------------------------------------------------------------------------
+# Bundled Third-Party Toolchains, Compiled Executables & Archives
+# Catatan:
+# - Folder ROBOTIS/ berisi distribusi ROBOTIS OpenCM IDE v1.0.4 (~158 MB x 4)
+#   yang sebaiknya diunduh dari situs resmi ROBOTIS, bukan disimpan di Git.
+# - Binary rilis seperti "Rataro Games.exe" sebaiknya didistribusikan melalui
+#   fitur GitHub Releases agar repositori tetap ringan.
+# ------------------------------------------------------------------------------
+ROBOTIS/
+ROBOTIS.zip
+*.exe
+*.dll
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# ------------------------------------------------------------------------------
+# Arduino / ROBOTIS OpenCM Build Artifacts
+# ------------------------------------------------------------------------------
+*.elf
+*.bin
+*.hex
+*.eep
+*.map
+*.lss
+*.sym
+*.o
+*.d
+.arduino/
+
+# ------------------------------------------------------------------------------
+# DipTrace PCB Backup & Temporary Files (menyimpan *.dip sumber tetap aman)
+# ------------------------------------------------------------------------------
+*.dip~
+*.dch~
+*.asc~
+*.bak
+
+# ------------------------------------------------------------------------------
+# IDE, Editor & Code Runner Temporary Files
+# ------------------------------------------------------------------------------
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+tempCodeRunnerFile.*
+
+# ------------------------------------------------------------------------------
+# Runtime Logs & Automation Outputs
+# ------------------------------------------------------------------------------
+@AutomationLog.txt
+*.log
+*.tmp
+*.temp
+
+# ------------------------------------------------------------------------------
+# OS Metadata Files (Windows / macOS / Linux)
+# ------------------------------------------------------------------------------
+desktop.ini
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+*.lnk
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ------------------------------------------------------------------------------
+# Local Environment & Secrets
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example

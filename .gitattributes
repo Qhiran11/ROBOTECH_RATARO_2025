@@ -1,0 +1,65 @@
+# ==============================================================================
+# .gitattributes — RATARO (KRSTI) | ROBOTECH TADULAKO & DIVISI IRIS 2025
+# ==============================================================================
+
+# Normalisasi line ending otomatis untuk file teks lintas OS (Windows/Linux/macOS)
+* text=auto
+
+# ------------------------------------------------------------------------------
+# Source Code & Dokumentasi (LF)
+# ------------------------------------------------------------------------------
+*.py text eol=lf
+*.ino text eol=lf linguist-language=C++
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.cfg text eol=lf
+*.ini text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.editorconfig text eol=lf
+LICENSE text eol=lf
+
+# Script khusus Windows (CRLF)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# ------------------------------------------------------------------------------
+# File Biner (mencegah kerusakan line-ending dan diff yang tidak terbaca)
+# ------------------------------------------------------------------------------
+*.png binary
+*.PNG binary
+*.jpg binary
+*.JPG binary
+*.jpeg binary
+*.JPEG binary
+*.webp binary
+*.ico binary
+*.ttf binary
+*.TTF binary
+*.dip binary
+*.pdf binary
+
+# ------------------------------------------------------------------------------
+# Git LFS untuk Media Besar & Artefak Biner (jika di-track secara eksplisit)
+# ------------------------------------------------------------------------------
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.opus filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.rar filter=lfs diff=lfs merge=lfs -text
+*.pkg filter=lfs diff=lfs merge=lfs -text
+
+# ------------------------------------------------------------------------------
+# Pengaturan GitHub Linguist (statistik bahasa repositori lebih akurat)
+# ------------------------------------------------------------------------------
+dokumentasi/** linguist-documentation
+Original Program/** linguist-vendored

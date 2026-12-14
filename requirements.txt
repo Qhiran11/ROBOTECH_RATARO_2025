@@ -1,0 +1,30 @@
+# ==============================================================================
+# Python Dependencies — RATARO (KRSTI) | ROBOTECH TADULAKO 2025
+# Target Environment: Python 3.10.x (diuji pada CPython 3.10.11 Windows)
+# ==============================================================================
+
+# --- Core: Serial, Vision & Input ---
+numpy>=1.26.0,<2.0.0
+opencv-python>=4.11.0,<4.12.0
+pyserial>=3.5
+keyboard>=0.13.5
+Pillow>=11.0.0
+
+# --- Modul Rataro Games & MediaPipe Pose Control ---
+# (Project/Rataro Games, Project/Robot Tari For Fun, python tari/Media Pipe)
+mediapipe==0.10.21
+protobuf>=4.25.0,<5.0.0
+imutils>=0.5.4
+pygame>=2.6.1
+
+# --- Modul Sistem Perekaman & Pemutaran Gerak (Motion Recorder) ---
+# (Program Perekaman Full*, python tari/program perekaman)
+# Catatan: pytesseract memerlukan instalasi Tesseract OCR di sistem operasi.
+PyAutoGUI>=0.9.54
+PyGetWindow>=0.0.9
+pytesseract>=0.3.10
+uiautomation>=2.0.18; sys_platform == "win32"
+
+# --- Opsional: Packaging ke Executable Windows (.exe) ---
+# Uncomment jika ingin membangun ulang Rataro Games.exe dengan PyInstaller:
+# pyinstaller>=6.14.2
